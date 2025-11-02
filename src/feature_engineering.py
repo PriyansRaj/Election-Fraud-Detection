@@ -74,6 +74,6 @@ class FeatureEngineering:
 
 
     def save(self) -> None:
-        save_df(self.save_path)
+        save_df(self.df,self.save_path)
 
 

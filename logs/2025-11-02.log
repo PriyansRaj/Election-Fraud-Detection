@@ -1,0 +1,296 @@
+2025-11-02 01:36:16 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:36:16 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:36:51 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:36:51 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:36:51 | INFO     | Object for feature engineering initiated
+2025-11-02 01:36:51 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:36:52 | INFO     | Vote share calculated successfully
+2025-11-02 01:36:52 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:36:52 | ERROR    | Error in preprocessing: save_df() missing 1 required positional argument: 'save_path'
+2025-11-02 01:37:27 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:37:27 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:37:27 | INFO     | Object for feature engineering initiated
+2025-11-02 01:37:27 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:37:27 | INFO     | Vote share calculated successfully
+2025-11-02 01:37:28 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:37:28 | ERROR    | Error in preprocessing: save_df() missing 1 required positional argument: 'save_path'
+2025-11-02 01:37:28 | ERROR    | CustomError: save_df() missing 1 required positional argument: 'save_path'
+2025-11-02 01:37:28 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 73, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 25, in featureEngineering
+    fe.save()
+    ~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 77, in save
+    save_df(self.save_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^
+TypeError: save_df() missing 1 required positional argument: 'save_path'
+
+2025-11-02 01:40:49 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:40:49 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:40:49 | INFO     | Object for feature engineering initiated
+2025-11-02 01:40:49 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:40:50 | INFO     | Vote share calculated successfully
+2025-11-02 01:40:50 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:40:50 | ERROR    | Failed to save file at data/processed\engineered.csv: name 'os' is not defined
+2025-11-02 01:40:50 | ERROR    | Error in preprocessing: name 'sys' is not defined
+2025-11-02 01:40:50 | ERROR    | CustomError: name 'sys' is not defined
+2025-11-02 01:40:50 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 17, in save_df
+    os.makedirs(os.path.dirname(save_path), exist_ok=True)
+    ^^
+NameError: name 'os' is not defined. Did you forget to import 'os'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 73, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 25, in featureEngineering
+    fe.save()
+    ~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 77, in save
+    save_df(self.df,self.save_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 22, in save_df
+    raise CustomError(e, sys)
+                         ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?
+
+2025-11-02 01:41:13 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:41:13 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:41:13 | INFO     | Object for feature engineering initiated
+2025-11-02 01:41:13 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:41:14 | INFO     | Vote share calculated successfully
+2025-11-02 01:41:14 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:41:14 | ERROR    | Failed to save file at data/processed\engineered.csv: name 'os' is not defined
+2025-11-02 01:41:14 | ERROR    | Error in preprocessing: name 'sys' is not defined
+2025-11-02 01:41:14 | ERROR    | CustomError: name 'sys' is not defined
+2025-11-02 01:41:14 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 17, in save_df
+    os.makedirs(os.path.dirname(save_path), exist_ok=True)
+    ^^
+NameError: name 'os' is not defined. Did you forget to import 'os'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 74, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 26, in featureEngineering
+    fe.save()
+    ~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 77, in save
+    save_df(self.df,self.save_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 22, in save_df
+    raise CustomError(e, sys)
+                         ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?
+
+2025-11-02 01:41:25 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:41:25 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:41:25 | INFO     | Object for feature engineering initiated
+2025-11-02 01:41:25 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:41:26 | INFO     | Vote share calculated successfully
+2025-11-02 01:41:26 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:41:26 | ERROR    | Failed to save file at data/processed\engineered.csv: name 'os' is not defined
+2025-11-02 01:41:26 | ERROR    | Error in preprocessing: name 'sys' is not defined
+2025-11-02 01:41:26 | ERROR    | CustomError: name 'sys' is not defined
+2025-11-02 01:41:26 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 17, in save_df
+    os.makedirs(os.path.dirname(save_path), exist_ok=True)
+    ^^
+NameError: name 'os' is not defined. Did you forget to import 'os'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 74, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 26, in featureEngineering
+    fe.save()
+    ~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 77, in save
+    save_df(self.df,self.save_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\utils.py", line 22, in save_df
+    raise CustomError(e, sys)
+                         ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?
+
+2025-11-02 01:41:52 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:41:52 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:41:52 | INFO     | Object for feature engineering initiated
+2025-11-02 01:41:52 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:41:53 | INFO     | Vote share calculated successfully
+2025-11-02 01:41:53 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:41:53 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:41:53 | ERROR    | Error in preprocessing: 'module' object is not callable
+2025-11-02 01:41:53 | ERROR    | CustomError: 'module' object is not callable
+2025-11-02 01:41:53 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 74, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 27, in featureEngineering
+    self.csv_path = os.path("data/processed/engineered.csv")
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'module' object is not callable
+
+2025-11-02 01:42:36 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:42:36 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:42:36 | INFO     | Object for feature engineering initiated
+2025-11-02 01:42:36 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:42:37 | INFO     | Vote share calculated successfully
+2025-11-02 01:42:37 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:42:37 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:42:37 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:42:37 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:42:37 | ERROR    | Error in preprocessing: 'DataPreprocessing' object has no attribute 'preprocessing_pipeline'
+2025-11-02 01:42:37 | ERROR    | CustomError: 'DataPreprocessing' object has no attribute 'preprocessing_pipeline'
+2025-11-02 01:42:37 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 76, in run
+    pipeline = self.preprocessing_pipeline()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataPreprocessing' object has no attribute 'preprocessing_pipeline'. Did you mean: 'PreprocessingPipeline'?
+
+2025-11-02 01:43:24 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:43:24 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:43:24 | INFO     | Object for feature engineering initiated
+2025-11-02 01:43:24 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:43:25 | INFO     | Vote share calculated successfully
+2025-11-02 01:43:25 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:43:25 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:43:25 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:43:25 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:43:25 | ERROR    | Error in preprocessing: DataPreprocessing.cat_transformer() missing 1 required positional argument: 'self'
+2025-11-02 01:43:25 | ERROR    | CustomError: DataPreprocessing.cat_transformer() missing 1 required positional argument: 'self'
+2025-11-02 01:43:25 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 76, in run
+    pipeline = self.PreprocessingPipeline()
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 61, in PreprocessingPipeline
+    ('cat', self.cat_transformer(), low_card_cat),
+            ~~~~~~~~~~~~~~~~~~~~^^
+TypeError: DataPreprocessing.cat_transformer() missing 1 required positional argument: 'self'
+
+2025-11-02 01:43:47 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:43:47 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:43:47 | INFO     | Object for feature engineering initiated
+2025-11-02 01:43:47 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:43:48 | INFO     | Vote share calculated successfully
+2025-11-02 01:43:48 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:43:49 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:43:49 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:43:49 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:43:49 | INFO     | Preprocessing pipeline created successfully.
+2025-11-02 01:43:49 | ERROR    | Error in preprocessing: A given column is not a column of the dataframe
+2025-11-02 01:43:49 | ERROR    | CustomError: A given column is not a column of the dataframe
+2025-11-02 01:43:49 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'pdi_x'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_indexing.py", line 443, in _get_column_indices
+    col_idx = all_columns.get_loc(col)
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'pdi_x'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 77, in run
+    processed = pipeline.fit_transform(self.df)
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 731, in fit_transform
+    return last_step.fit_transform(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        Xt, y, **last_step_params["fit_transform"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 988, in fit_transform
+    self._validate_column_callables(X)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 541, in _validate_column_callables
+    transformer_to_input_indices[name] = _get_column_indices(X, columns)
+                                         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_indexing.py", line 451, in _get_column_indices
+    raise ValueError("A given column is not a column of the dataframe") from e
+ValueError: A given column is not a column of the dataframe
+
+2025-11-02 01:49:04 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:49:04 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:49:04 | INFO     | Object for feature engineering initiated
+2025-11-02 01:49:04 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:49:05 | INFO     | Vote share calculated successfully
+2025-11-02 01:49:05 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:49:06 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:49:06 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:49:06 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:49:06 | INFO     | Preprocessing pipeline created successfully.
+2025-11-02 01:49:06 | ERROR    | Error in preprocessing: name 'save_df' is not defined
+2025-11-02 01:49:06 | ERROR    | CustomError: name 'save_df' is not defined
+2025-11-02 01:49:06 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 79, in run
+    save_df(self.df,self.save_path)
+    ^^^^^^^
+NameError: name 'save_df' is not defined
+
+2025-11-02 01:55:20 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:55:20 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:55:20 | INFO     | Object for feature engineering initiated
+2025-11-02 01:55:20 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:55:21 | INFO     | Vote share calculated successfully
+2025-11-02 01:55:21 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:55:21 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:55:21 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:55:21 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:55:21 | INFO     | Preprocessing pipeline created successfully.
+2025-11-02 01:55:21 | ERROR    | Error in preprocessing: name 'save_df' is not defined
+2025-11-02 01:55:21 | ERROR    | CustomError: name 'save_df' is not defined
+2025-11-02 01:55:21 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 79, in run
+    save_df(self.df,self.save_path)
+    ^^^^^^^
+NameError: name 'save_df' is not defined
+
+2025-11-02 01:55:50 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-02 01:55:50 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-02 01:55:50 | INFO     | Object for feature engineering initiated
+2025-11-02 01:55:50 | INFO     | Voter turnout calculated successfully
+2025-11-02 01:55:51 | INFO     | Vote share calculated successfully
+2025-11-02 01:55:51 | INFO     | PDI calculated and merged successfully
+2025-11-02 01:55:51 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-02 01:55:51 | INFO     | Reading CSV file from path: C:\Users\eru33\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-02 01:55:52 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-02 01:55:52 | INFO     | Preprocessing pipeline created successfully.
+2025-11-02 01:55:52 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-02 01:55:52 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv

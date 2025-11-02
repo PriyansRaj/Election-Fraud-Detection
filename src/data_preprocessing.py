@@ -5,7 +5,11 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import KNNImputer,SimpleImputer
 from src.feature_engineering import FeatureEngineering
-from src.utils import read_csv
+from src.utils import read_csv,save_df
+import os
+from src.logging import logger
+from src.error import CustomError
+import sys
 
 class DataPreprocessing:
     def __init__(self,csv_path):
@@ -20,7 +24,7 @@ class DataPreprocessing:
         fe.vote_share()
         fe.get_pdi()
         fe.save()
-        self.csv_path = os.path("data/processed/engineered.csv")
+        self.csv_path = os.path.abspath("data\\processed\\engineered.csv")
         self.df = read_csv(self.csv_path)
 
     @staticmethod
@@ -43,7 +47,7 @@ class DataPreprocessing:
         self.df = self.df.drop(columns=['pc_name', 'cand_name'])
         low_card_cat = ['st_name', 'pc_type', 'cand_sex']
         high_card_cat = ['partyname', 'partyabbre']
-        numeric_cols = ['year', 'pc_no', 'totvotpoll', 'electors', 'voter_turnout', 'vote_share', 'pdi_x']
+        numeric_cols = ['year', 'pc_no', 'totvotpoll', 'electors', 'voter_turnout', 'vote_share', 'pdi']
        
         for col in high_card_cat:
             freq_map = self.df[col].value_counts().to_dict()
@@ -54,8 +58,8 @@ class DataPreprocessing:
       
         preprocessor = ColumnTransformer(
             transformers=[
-                ('cat', self.cat_transformer(), low_card_cat),
-                ('num', self.num_transformer(), numeric_cols)
+                ('cat', self.cat_transformer(self), low_card_cat),
+                ('num', self.num_transformer(self), numeric_cols)
             ]
         )
 
@@ -69,10 +73,10 @@ class DataPreprocessing:
             if self.df is None:
                 self.featureEngineering()
 
-            pipeline = self.preprocessing_pipeline()
+            pipeline = self.PreprocessingPipeline()
             processed = pipeline.fit_transform(self.df)
 
-            save_df(self.save_path)
+            save_df(self.df,self.save_path)
             logger.info(f"Preprocessed data saved to {self.save_path}")
 
         except Exception as e:

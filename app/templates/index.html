@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Election Fraud Detection</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🗳️ Election Fraud Detection</h1>
+      <p>Upload your preprocessed CSV file to detect anomalies.</p>
+
+      <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".csv" required />
+        <button type="submit">Predict Fraud</button>
+      </form>
+    </div>
+  </body>
+</html>

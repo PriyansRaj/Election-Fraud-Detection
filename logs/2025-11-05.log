@@ -1,0 +1,23 @@
+2025-11-05 01:56:46 | INFO     | Loaded data from data\processed\preprocessed.csv, shape=(73081, 59)
+2025-11-05 01:56:46 | INFO     | Starting Model Trainer pipeline...
+2025-11-05 01:56:46 | INFO     | PCA transformation applied successfully.
+2025-11-05 10:31:15 | INFO     | Loaded data from data\processed\preprocessed.csv, shape=(73081, 59)
+2025-11-05 10:31:15 | INFO     | Starting Model Trainer pipeline...
+2025-11-05 10:31:15 | INFO     | PCA transformation applied successfully.
+2025-11-05 11:13:05 | INFO     | All models evaluated successfully.
+2025-11-05 11:13:06 | INFO     | PCA transformation applied successfully.
+2025-11-05 12:28:30 | INFO     | Loaded data from data\processed\preprocessed.csv, shape=(73081, 59)
+2025-11-05 12:28:30 | INFO     | Starting Model Trainer pipeline...
+2025-11-05 12:28:30 | INFO     | PCA transformation applied successfully.
+2025-11-05 13:30:37 | INFO     | All models evaluated successfully.
+2025-11-05 13:30:37 | INFO     | PCA transformation applied successfully.
+2025-11-05 13:37:45 | INFO     | Loaded data from data\processed\preprocessed.csv, shape=(73081, 59)
+2025-11-05 13:37:45 | INFO     | Starting Model Trainer pipeline...
+2025-11-05 13:37:45 | INFO     | PCA transformation applied successfully.
+2025-11-05 14:57:04 | INFO     | All models evaluated successfully.
+2025-11-05 14:57:04 | INFO     | PCA transformation applied successfully.
+2025-11-05 18:11:27 | INFO     | File saved successfully: artifacts/results/result_train.csv
+2025-11-05 18:11:27 | INFO     | File saved successfully: artifacts/results/result_test.csv
+2025-11-05 18:11:27 | INFO     | File saved successfully: artifacts/model.best_train_model.pkl
+2025-11-05 18:11:27 | INFO     | File saved successfully: artifacts/model.best_test_model.pkl
+2025-11-05 18:11:27 | INFO     | Best model selected and results saved.

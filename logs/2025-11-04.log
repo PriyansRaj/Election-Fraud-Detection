@@ -1,0 +1,95 @@
+2025-11-04 22:43:38 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-04 22:43:38 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-04 22:43:38 | INFO     | Object for feature engineering initiated
+2025-11-04 22:43:38 | INFO     | Voter turnout calculated successfully
+2025-11-04 22:43:39 | INFO     | Vote share calculated successfully
+2025-11-04 22:43:39 | INFO     | PDI calculated and merged successfully
+2025-11-04 22:43:40 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-04 22:43:40 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-04 22:43:40 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-04 22:43:40 | INFO     | Preprocessing pipeline created successfully.
+2025-11-04 22:43:40 | ERROR    | Failed to save file at data/processed\preprocessed.csv: 'csr_matrix' object has no attribute 'to_csv'
+2025-11-04 22:43:40 | ERROR    | CustomError: 'csr_matrix' object has no attribute 'to_csv' | Root cause :<module 'sys' (built-in)>
+2025-11-04 22:43:40 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 20, in save_df
+    df.to_csv(save_path, index=False)
+    ^^^^^^^^^
+AttributeError: 'csr_matrix' object has no attribute 'to_csv'. Did you mean: 'tocsc'?
+
+2025-11-04 22:43:40 | ERROR    | Error in preprocessing: [2025-11-04 22:43:40] 'csr_matrix' object has no attribute 'to_csv' | Root Cause: <module 'sys' (built-in)>
+2025-11-04 22:43:40 | ERROR    | CustomError: [2025-11-04 22:43:40] 'csr_matrix' object has no attribute 'to_csv' | Root Cause: <module 'sys' (built-in)>
+2025-11-04 22:43:40 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 20, in save_df
+    df.to_csv(save_path, index=False)
+    ^^^^^^^^^
+AttributeError: 'csr_matrix' object has no attribute 'to_csv'. Did you mean: 'tocsc'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 80, in run
+    save_df(processed,self.save_path)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 24, in save_df
+    raise CustomError(e, sys)
+src.error.CustomError: [2025-11-04 22:43:40] 'csr_matrix' object has no attribute 'to_csv' | Root Cause: <module 'sys' (built-in)>
+
+2025-11-04 22:44:29 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-04 22:44:29 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-04 22:44:29 | INFO     | Object for feature engineering initiated
+2025-11-04 22:44:29 | INFO     | Voter turnout calculated successfully
+2025-11-04 22:44:30 | INFO     | Vote share calculated successfully
+2025-11-04 22:44:30 | INFO     | PDI calculated and merged successfully
+2025-11-04 22:44:31 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-04 22:44:31 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-04 22:44:31 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-04 22:44:31 | INFO     | Preprocessing pipeline created successfully.
+2025-11-04 22:44:37 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-04 22:44:37 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv
+2025-11-04 22:46:02 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-04 22:46:02 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-04 22:46:02 | INFO     | Object for feature engineering initiated
+2025-11-04 22:46:02 | INFO     | Voter turnout calculated successfully
+2025-11-04 22:46:03 | INFO     | Vote share calculated successfully
+2025-11-04 22:46:03 | INFO     | PDI calculated and merged successfully
+2025-11-04 22:46:03 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-04 22:46:03 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-04 22:46:03 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-04 22:46:03 | INFO     | Preprocessing pipeline created successfully.
+2025-11-04 22:46:06 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-04 22:46:06 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv
+2025-11-04 22:59:38 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-04 22:59:39 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-04 22:59:39 | INFO     | Object for feature engineering initiated
+2025-11-04 22:59:39 | INFO     | Voter turnout calculated successfully
+2025-11-04 22:59:40 | INFO     | Vote share calculated successfully
+2025-11-04 22:59:40 | INFO     | PDI calculated and merged successfully
+2025-11-04 22:59:41 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-04 22:59:41 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-04 22:59:41 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-04 22:59:41 | ERROR    | Error in preprocessing: name 'save_obj' is not defined
+2025-11-04 22:59:41 | ERROR    | CustomError: name 'save_obj' is not defined
+2025-11-04 22:59:41 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 79, in run
+    pipeline = self.PreprocessingPipeline()
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 71, in PreprocessingPipeline
+    save_obj(pipeline,self.obj_path)
+    ^^^^^^^^
+NameError: name 'save_obj' is not defined. Did you mean: 'save_df'?
+
+2025-11-04 22:59:52 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\raw\election.csv
+2025-11-04 22:59:52 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-04 22:59:52 | INFO     | Object for feature engineering initiated
+2025-11-04 22:59:52 | INFO     | Voter turnout calculated successfully
+2025-11-04 22:59:53 | INFO     | Vote share calculated successfully
+2025-11-04 22:59:53 | INFO     | PDI calculated and merged successfully
+2025-11-04 22:59:54 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-04 22:59:54 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-04 22:59:54 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-04 22:59:54 | INFO     | File saved successfully: artifacts\pipeline.pkl
+2025-11-04 22:59:54 | INFO     | Preprocessing pipeline created successfully.
+2025-11-04 22:59:56 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-04 22:59:56 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv

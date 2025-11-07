@@ -5,7 +5,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import KNNImputer,SimpleImputer
 from src.feature_engineering import FeatureEngineering
-from src.utils import read_csv,save_df
+from src.utils import read_csv,save_df,save_obj
 import os
 from src.logging import logger
 from src.error import CustomError
@@ -16,6 +16,7 @@ class DataPreprocessing:
         self.csv_path = csv_path
         self.df = None
         self.save_path = os.path.join("data/processed", "preprocessed.csv")
+        self.obj_path = os.path.join("artifacts",'pipeline.pkl')
 
     def featureEngineering(self):
         fe = FeatureEngineering(csv_path=self.csv_path)
@@ -62,11 +63,12 @@ class DataPreprocessing:
                 ('num', self.num_transformer(self), numeric_cols)
             ]
         )
+        
 
         pipeline = Pipeline(steps=[
             ('preprocessor', preprocessor)
         ])
-        logger.info("Preprocessing pipeline created successfully.")
+        
         return pipeline
     def run(self):
         try:
@@ -76,9 +78,9 @@ class DataPreprocessing:
             pipeline = self.PreprocessingPipeline()
             processed = pipeline.fit_transform(self.df)
 
-            save_df(self.df,self.save_path)
+            save_df(pd.DataFrame(processed.toarray()),self.save_path)
             logger.info(f"Preprocessed data saved to {self.save_path}")
-
+            return read_csv(self.save_path)
         except Exception as e:
             logger.error(f"Error in preprocessing: {e}")
             raise CustomError(e)

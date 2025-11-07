@@ -1,0 +1,362 @@
+2025-11-07 17:27:39 | INFO     | Loaded data from data\processed\preprocessed.csv, shape=(73081, 59)
+2025-11-07 17:27:39 | INFO     | Starting Model Trainer pipeline...
+2025-11-07 17:27:39 | INFO     | PCA transformation applied successfully.
+2025-11-07 17:32:36 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:32:36 | ERROR    | Model file not found at: artifacts\models\best_train_model.pkl
+2025-11-07 17:32:36 | ERROR    | CustomError: Model file missing: artifacts\models\best_train_model.pkl | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:32:36 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 24, in predict
+    model = load_obj(model_path)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 76, in load_obj
+    with open(obj_path,'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\models\\best_train_model.pkl'
+
+2025-11-07 17:32:36 | ERROR    | Prediction failed: [2025-11-07 17:32:36] Model file missing: artifacts\models\best_train_model.pkl | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:34:21 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:34:21 | ERROR    | Model file not found at: artifacts\models\best_train_model.pkl
+2025-11-07 17:34:21 | ERROR    | CustomError: Model file missing: artifacts\models\best_train_model.pkl | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:34:21 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 24, in predict
+    model = load_obj(model_path)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 76, in load_obj
+    with open(obj_path,'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\models\\best_train_model.pkl'
+
+2025-11-07 17:34:21 | ERROR    | Prediction failed: [2025-11-07 17:34:21] Model file missing: artifacts\models\best_train_model.pkl | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:34:25 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:34:25 | ERROR    | Model file not found at: artifacts\models\best_train_model.pkl
+2025-11-07 17:34:25 | ERROR    | CustomError: Model file missing: artifacts\models\best_train_model.pkl | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:34:25 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 24, in predict
+    model = load_obj(model_path)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 76, in load_obj
+    with open(obj_path,'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\models\\best_train_model.pkl'
+
+2025-11-07 17:34:25 | ERROR    | Prediction failed: [2025-11-07 17:34:25] Model file missing: artifacts\models\best_train_model.pkl | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:34:28 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:34:28 | ERROR    | Model file not found at: artifacts\models\best_train_model.pkl
+2025-11-07 17:34:28 | ERROR    | CustomError: Model file missing: artifacts\models\best_train_model.pkl | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:34:28 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 24, in predict
+    model = load_obj(model_path)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 76, in load_obj
+    with open(obj_path,'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\models\\best_train_model.pkl'
+
+2025-11-07 17:34:28 | ERROR    | Prediction failed: [2025-11-07 17:34:28] Model file missing: artifacts\models\best_train_model.pkl | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:34:46 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:34:46 | ERROR    | Model file not found at: artifacts\models\best_train_model.pkl
+2025-11-07 17:34:46 | ERROR    | CustomError: Model file missing: artifacts\models\best_train_model.pkl | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:34:46 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 24, in predict
+    model = load_obj(model_path)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\utils.py", line 76, in load_obj
+    with open(obj_path,'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\models\\best_train_model.pkl'
+
+2025-11-07 17:34:46 | ERROR    | Prediction failed: [2025-11-07 17:34:46] Model file missing: artifacts\models\best_train_model.pkl | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:35:05 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:35:05 | INFO     | Model loaded successfully from: artifacts\models\model.best_train_model.pkl
+2025-11-07 17:35:05 | WARNING  | Model has no decision function or score sample
+2025-11-07 17:35:05 | ERROR    | Prediction failed: name 'np' is not defined
+2025-11-07 17:35:05 | ERROR    | CustomError: name 'np' is not defined | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:35:05 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 33, in predict
+    scores = np.zeros(len(data))
+             ^^
+NameError: name 'np' is not defined
+
+2025-11-07 17:35:05 | ERROR    | Prediction failed: [2025-11-07 17:35:05] name 'np' is not defined | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:38:01 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:38:01 | INFO     | Model loaded successfully from: artifacts\models\model.best_train_model.pkl
+2025-11-07 17:38:01 | WARNING  | Model has no decision function or score sample
+2025-11-07 17:38:01 | ERROR    | Prediction failed: name 'max_s' is not defined
+2025-11-07 17:38:01 | ERROR    | CustomError: name 'max_s' is not defined | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:38:01 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 35, in predict
+    norm_scores = (scores-min_s) / (max_s - min_s + 1e-8)
+                                    ^^^^^
+NameError: name 'max_s' is not defined. Did you mean: 'max_x'?
+
+2025-11-07 17:38:01 | ERROR    | Prediction failed: [2025-11-07 17:38:01] name 'max_s' is not defined | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:38:17 | INFO     | Uploaded file: state-election.csv, Shape: (327294, 11)
+2025-11-07 17:38:17 | INFO     | Model loaded successfully from: artifacts\models\model.best_train_model.pkl
+2025-11-07 17:38:17 | WARNING  | Model has no decision function or score sample
+2025-11-07 17:38:19 | INFO     | File saved successfully: artifacts\predictions\fraud_predictions.csv
+2025-11-07 17:38:19 | INFO     | Predictions saved successfully at artifacts\predictions\fraud_predictions.csv
+2025-11-07 17:38:19 | INFO     | Detected 327294 suspicious records (100.00%)
+2025-11-07 17:38:21 | INFO     | Predictions generated successfully
+2025-11-07 17:38:45 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:38:45 | INFO     | Model loaded successfully from: artifacts\models\model.best_train_model.pkl
+2025-11-07 17:38:45 | WARNING  | Model has no decision function or score sample
+2025-11-07 17:38:45 | INFO     | File saved successfully: artifacts\predictions\fraud_predictions.csv
+2025-11-07 17:38:45 | INFO     | Predictions saved successfully at artifacts\predictions\fraud_predictions.csv
+2025-11-07 17:38:45 | INFO     | Detected 73081 suspicious records (100.00%)
+2025-11-07 17:38:45 | INFO     | Predictions generated successfully
+2025-11-07 17:42:32 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:42:32 | INFO     | File saved successfully: artifacts\predictions\fraud_predictions.csv
+2025-11-07 17:42:33 | INFO     | Predictions generated successfully
+2025-11-07 17:50:39 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:50:39 | ERROR    | CustomError: Preprocessor file missing. Run DataPreprocessing first. | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:50:39 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 21, in predict
+    raise FileNotFoundError("Preprocessor file missing. Run DataPreprocessing first.")
+FileNotFoundError: Preprocessor file missing. Run DataPreprocessing first.
+
+2025-11-07 17:50:39 | ERROR    | Prediction failed: [2025-11-07 17:50:39] Preprocessor file missing. Run DataPreprocessing first. | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:50:56 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:50:56 | ERROR    | CustomError: Pipeline is not fitted yet. | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:50:56 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 53, in _raise_or_warn_if_not_fitted
+    yield
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 1093, in transform
+    Xt = transform.transform(Xt, **routed_params[name].transform)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1055, in transform
+    check_is_fitted(self)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\validation.py", line 1754, in check_is_fitted
+    raise NotFittedError(msg % {"name": type(estimator).__name__})
+sklearn.exceptions.NotFittedError: This ColumnTransformer instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 26, in predict
+    X_processed = preprocessor.transform(raw_df)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 1085, in transform
+    with _raise_or_warn_if_not_fitted(self):
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 55, in _raise_or_warn_if_not_fitted
+    raise NotFittedError("Pipeline is not fitted yet.") from exc
+sklearn.exceptions.NotFittedError: Pipeline is not fitted yet.
+
+2025-11-07 17:50:56 | ERROR    | Prediction failed: [2025-11-07 17:50:56] Pipeline is not fitted yet. | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:51:05 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:51:05 | ERROR    | CustomError: Pipeline is not fitted yet. | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:51:05 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 53, in _raise_or_warn_if_not_fitted
+    yield
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 1093, in transform
+    Xt = transform.transform(Xt, **routed_params[name].transform)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1055, in transform
+    check_is_fitted(self)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\validation.py", line 1754, in check_is_fitted
+    raise NotFittedError(msg % {"name": type(estimator).__name__})
+sklearn.exceptions.NotFittedError: This ColumnTransformer instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 26, in predict
+    X_processed = preprocessor.transform(raw_df)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 1085, in transform
+    with _raise_or_warn_if_not_fitted(self):
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 55, in _raise_or_warn_if_not_fitted
+    raise NotFittedError("Pipeline is not fitted yet.") from exc
+sklearn.exceptions.NotFittedError: Pipeline is not fitted yet.
+
+2025-11-07 17:51:05 | ERROR    | Prediction failed: [2025-11-07 17:51:05] Pipeline is not fitted yet. | Root Cause: <module 'sys' (built-in)>
+2025-11-07 17:53:12 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 17:53:12 | ERROR    | CustomError: A given column is not a column of the dataframe | Root cause :<module 'sys' (built-in)>
+2025-11-07 17:53:12 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'voter_turnout'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_indexing.py", line 443, in _get_column_indices
+    col_idx = all_columns.get_loc(col)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'voter_turnout'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 26, in predict
+    X_processed = preprocessor.fit_transform(raw_df)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\pipeline.py", line 731, in fit_transform
+    return last_step.fit_transform(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        Xt, y, **last_step_params["fit_transform"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 988, in fit_transform
+    self._validate_column_callables(X)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 541, in _validate_column_callables
+    transformer_to_input_indices[name] = _get_column_indices(X, columns)
+                                         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\venv\Lib\site-packages\sklearn\utils\_indexing.py", line 451, in _get_column_indices
+    raise ValueError("A given column is not a column of the dataframe") from e
+ValueError: A given column is not a column of the dataframe
+
+2025-11-07 17:53:12 | ERROR    | Prediction failed: [2025-11-07 17:53:12] A given column is not a column of the dataframe | Root Cause: <module 'sys' (built-in)>
+2025-11-07 18:06:09 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 18:06:09 | ERROR    | Prediction failed: name 'os' is not defined
+2025-11-07 18:09:10 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 18:09:10 | INFO     | File saved successfully: data/processed\.csv
+2025-11-07 18:09:10 | INFO     | Reading CSV file from path: data/processed\.csv
+2025-11-07 18:09:11 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-07 18:09:11 | INFO     | Object for feature engineering initiated
+2025-11-07 18:09:11 | INFO     | Voter turnout calculated successfully
+2025-11-07 18:09:12 | INFO     | Vote share calculated successfully
+2025-11-07 18:09:13 | INFO     | PDI calculated and merged successfully
+2025-11-07 18:09:13 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-07 18:09:13 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-07 18:09:13 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-07 18:09:18 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-07 18:09:18 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv
+2025-11-07 18:09:18 | INFO     | Reading CSV file from path: data/processed\preprocessed.csv
+2025-11-07 18:09:18 | INFO     | CSV loaded successfully. Shape: (73081, 59)
+2025-11-07 18:09:18 | ERROR    | CustomError: name 'raw_df' is not defined | Root cause :<module 'sys' (built-in)>
+2025-11-07 18:09:18 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 64, in predict
+    result_df = raw_df.copy()
+                ^^^^^^
+NameError: name 'raw_df' is not defined
+
+2025-11-07 18:09:18 | ERROR    | Prediction failed: [2025-11-07 18:09:18] name 'raw_df' is not defined | Root Cause: <module 'sys' (built-in)>
+2025-11-07 18:10:27 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 18:10:28 | INFO     | File saved successfully: data/processed\.csv
+2025-11-07 18:10:28 | INFO     | Reading CSV file from path: data/processed\.csv
+2025-11-07 18:10:28 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-07 18:10:28 | INFO     | Object for feature engineering initiated
+2025-11-07 18:10:28 | INFO     | Voter turnout calculated successfully
+2025-11-07 18:10:29 | INFO     | Vote share calculated successfully
+2025-11-07 18:10:30 | INFO     | PDI calculated and merged successfully
+2025-11-07 18:10:30 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-07 18:10:30 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-07 18:10:31 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-07 18:10:35 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-07 18:10:35 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv
+2025-11-07 18:10:35 | INFO     | Reading CSV file from path: data/processed\preprocessed.csv
+2025-11-07 18:10:35 | INFO     | CSV loaded successfully. Shape: (73081, 59)
+2025-11-07 18:10:39 | INFO     | File saved successfully: artifacts\predictions\fraud_predictions.csv
+2025-11-07 18:10:44 | INFO     | Predictions generated successfully
+2025-11-07 18:17:21 | INFO     | Uploaded file: election.csv, Shape: (73081, 11)
+2025-11-07 18:17:21 | INFO     | File saved successfully: data/processed\.csv
+2025-11-07 18:17:21 | INFO     | Reading CSV file from path: data/processed\.csv
+2025-11-07 18:17:22 | INFO     | CSV loaded successfully. Shape: (73081, 11)
+2025-11-07 18:17:22 | INFO     | Object for feature engineering initiated
+2025-11-07 18:17:22 | INFO     | Voter turnout calculated successfully
+2025-11-07 18:17:23 | INFO     | Vote share calculated successfully
+2025-11-07 18:17:23 | INFO     | PDI calculated and merged successfully
+2025-11-07 18:17:24 | INFO     | File saved successfully: data/processed\engineered.csv
+2025-11-07 18:17:24 | INFO     | Reading CSV file from path: C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\data\processed\engineered.csv
+2025-11-07 18:17:24 | INFO     | CSV loaded successfully. Shape: (73081, 14)
+2025-11-07 18:17:28 | INFO     | File saved successfully: data/processed\preprocessed.csv
+2025-11-07 18:17:28 | INFO     | Preprocessed data saved to data/processed\preprocessed.csv
+2025-11-07 18:17:28 | INFO     | Reading CSV file from path: data/processed\preprocessed.csv
+2025-11-07 18:17:28 | INFO     | CSV loaded successfully. Shape: (73081, 59)
+2025-11-07 18:17:31 | INFO     | File saved successfully: artifacts\predictions\fraud_predictions.csv
+2025-11-07 18:17:33 | INFO     | Predictions generated successfully
+2025-11-07 18:25:14 | INFO     | Uploaded file: temp.csv, Shape: (24, 11)
+2025-11-07 18:25:14 | INFO     | File saved successfully: data/processed\.csv
+2025-11-07 18:25:14 | INFO     | Reading CSV file from path: data/processed\.csv
+2025-11-07 18:25:14 | INFO     | CSV loaded successfully. Shape: (24, 11)
+2025-11-07 18:25:14 | INFO     | Object for feature engineering initiated
+2025-11-07 18:25:14 | INFO     | Voter turnout calculated successfully
+2025-11-07 18:25:14 | ERROR    | Error calculating vote share: "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']"
+2025-11-07 18:25:14 | ERROR    | CustomError: "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root cause :<module 'sys' (built-in)>
+2025-11-07 18:25:14 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 38, in vote_share
+    raise KeyError(f"Missing one of required columns: {required_cols}")
+KeyError: "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']"
+
+2025-11-07 18:25:14 | ERROR    | Error in preprocessing: [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)>
+2025-11-07 18:25:14 | ERROR    | CustomError: [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)>
+2025-11-07 18:25:14 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 38, in vote_share
+    raise KeyError(f"Missing one of required columns: {required_cols}")
+KeyError: "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 76, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 25, in featureEngineering
+    fe.vote_share()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 47, in vote_share
+    raise CustomError(e, sys)
+src.error.CustomError: [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)>
+
+2025-11-07 18:25:14 | ERROR    | CustomError: [2025-11-07 18:25:14] [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)> | Root cause :<module 'sys' (built-in)>
+2025-11-07 18:25:14 | DEBUG    | Traceback:
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 38, in vote_share
+    raise KeyError(f"Missing one of required columns: {required_cols}")
+KeyError: "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 76, in run
+    self.featureEngineering()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 25, in featureEngineering
+    fe.vote_share()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\feature_engineering.py", line 47, in vote_share
+    raise CustomError(e, sys)
+src.error.CustomError: [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\anomaly_detection.py", line 20, in predict
+    df = dp.run()
+  File "C:\Users\eru33\OneDrive\Documents\Project\election-fraud-detection\src\data_preprocessing.py", line 86, in run
+    raise CustomError(e)
+src.error.CustomError: [2025-11-07 18:25:14] [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)>
+
+2025-11-07 18:25:14 | ERROR    | Prediction failed: [2025-11-07 18:25:14] [2025-11-07 18:25:14] [2025-11-07 18:25:14] "Missing one of required columns: ['year', 'pc_name', 'totvotpoll']" | Root Cause: <module 'sys' (built-in)> | Root Cause: <module 'sys' (built-in)>

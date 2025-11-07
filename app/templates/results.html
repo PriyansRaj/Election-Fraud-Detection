@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fraud Detection Results</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📊 Fraud Detection Results</h1>
+      <p>Total records: <strong>{{ total }}</strong></p>
+      <p>
+        Suspicious cases: <strong style="color: red">{{ fraud_count }}</strong>
+      </p>
+      <p>Fraud Percentage: <strong>{{ fraud_pct }}%</strong></p>
+
+      <a href="/">🔁 Upload another file</a>
+      <br /><br />
+      <a href="/{{ results_path }}" download>⬇️ Download Predictions CSV</a>
+    </div>
+  </body>
+</html>

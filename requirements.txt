@@ -3,10 +3,13 @@ numpy
 scikit-learn
 matplotlib
 seaborn
-streamlit
+ 
 plotly
 joblib
 xgboost
 catboost
-flask
+fastapi
+uvicorn 
+jinja2 
+python-multipart
 

@@ -1,170 +1,126 @@
 # 🗳️ Election Fraud Detection using Machine Learning
 
-This project aims to detect **anomalies and potential fraud** in election data using **machine learning**.
-By analyzing patterns in voter turnout, vote distributions, and regional statistics, the system flags suspicious polling stations or regions that deviate from expected behavior.
+> **A data-driven system to detect potential election irregularities using unsupervised anomaly detection and statistical feature engineering.**
 
 ---
 
-## 🚀 Project Overview
+## 🚀 Overview
 
-Elections are critical to democracy, but fraudulent patterns—such as ballot stuffing, unrealistic turnout, or tampered counts—can compromise integrity.
-This project builds an **anomaly detection model** that identifies irregularities using unsupervised ML techniques like **Isolation Forest** and **Local Outlier Factor**.
+This project identifies **potential election fraud patterns** by analyzing constituency-level voting data using unsupervised machine learning techniques.  
+It applies **anomaly detection**, **feature engineering**, and **dynamic thresholding** to flag unusually high or skewed voting patterns such as:
 
-It includes:
+- Near 100% voter turnout
+- Extreme vote share dominance
+- Over-voting (votes > electors)
+- Irregular party dominance index (PDI)
 
-- Data preprocessing & feature engineering
-- Anomaly detection model
-- Interactive dashboard for visualization (Streamlit)
+A **FastAPI-powered web interface** allows users to upload election data and view suspicious results interactively.
 
 ---
 
-## 🧱 Project Structure
+## ⚙️ Features
+
+✅ **End-to-End ML Pipeline**  
+✅ **Feature Engineering (turnout, vote share, PDI)**  
+✅ **Unsupervised Models (Isolation Forest, LOF, SVM, DBSCAN)**  
+✅ **Smart Fraud Flagging (Z-score & percentile thresholding)**  
+✅ **FastAPI + Jinja Frontend**  
+✅ **Downloadable CSV Results**
+
+---
+
+## 🧩 Tech Stack
+
+**Backend:** Python, FastAPI, Scikit-learn, Pandas, NumPy  
+**Frontend:** HTML, CSS (Jinja templates)  
+**DevOps:** Logging, Error handling, Modular ML pipeline
+
+---
+
+## 🏗️ Project Structure
 
 ```
 election-fraud-detection/
-│
-├── data/
-│   ├── raw/                # Original election datasets
-│   ├── processed/          # Cleaned and feature-engineered data
-│
-├── notebooks/
-│   ├── 01_eda.ipynb        # Exploratory data analysis
-│   ├── 02_modeling.ipynb   # Model development
-│
-├── src/
-│   ├── data_preprocessing.py
-│   ├── feature_engineering.py
-│   ├── anomaly_detection.py
-│   ├── model_training.py
-│   ├── evaluation.py
-│
 ├── app/
-│   ├── app.py              # Streamlit dashboard
-│
-├── artifacts/              # Saved models and scalers
+│   ├── main.py
+│   ├── templates/
+│   └── static/
+├── src/
+│   ├── feature_engineering.py
+│   ├── data_preprocessing.py
+│   ├── prediction.py
+│   ├── utils.py
+│   ├── logging.py
+│   └── error.py
+├── artifacts/
+│   ├── models/
+│   └── predictions/
+├── data/
+│   ├── raw/
+│   └── processed/
 ├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## ⚙️ Installation & Setup
+## Machine Learning Approach
 
-### 1️⃣ Clone the repository
+| Stage                   | Technique                  | Purpose             |
+| ----------------------- | -------------------------- | ------------------- |
+| **Feature Engineering** | Domain metrics             | Turnout, Share, PDI |
+| **Preprocessing**       | Encoding + Scaling         | Normalize inputs    |
+| **Anomaly Detection**   | Isolation Forest, LOF, SVM | Identify outliers   |
+| **Thresholding**        | Z-score + Percentile       | Detect risk         |
+| **Output**              | Fraud flag + score         | Rank anomalies      |
+
+---
+
+## 🌐 Run Locally
 
 ```bash
-git clone https://github.com/PriyansRaj/election-fraud-detection.git
+git clone https://github.com/yourusername/election-fraud-detection.git
 cd election-fraud-detection
-```
 
-### 2️⃣ Create a virtual environment
-
-#### Windows:
-
-```bash
 python -m venv venv
+# Windows
 venv\Scripts\activate
-```
-
-#### Linux/macOS:
-
-```bash
-python3 -m venv venv
+# Linux / macOS
 source venv/bin/activate
-```
 
-### 3️⃣ Install dependencies
-
-```bash
 pip install -r requirements.txt
+uvicorn app.main:app --reload
 ```
+
+Visit 👉 [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ---
 
-## 📊 Usage
+## 📊 Example Output
 
-### 🧹 Step 1: Prepare your data
-
-Place your raw election dataset (CSV) inside:
-
-```
-data/raw/
-```
-
-### 🧠 Step 2: Train or test the model
-
-You can run notebooks or scripts in `/src` to train the anomaly detection model.
-
-Example:
-
-```bash
-python src/anomaly_detection.py
-```
-
-### 💻 Step 3: Launch the Streamlit dashboard
-
-```bash
-streamlit run app/app.py
-```
-
-Then open your browser to:
-
-```
-http://localhost:8501
-```
-
-Upload the processed dataset to view anomalies and statistics.
-
----
-
-## 🧰 Tech Stack
-
-- **Language:** Python 3.x
-- **Libraries:** pandas, numpy, scikit-learn, matplotlib, seaborn, plotly, streamlit, joblib
-- **ML Techniques:** Isolation Forest, Local Outlier Factor, One-Class SVM
-- **Visualization:** Plotly, Streamlit
-
----
-
-## 📈 Features
-
-✅ Detects suspicious polling stations based on turnout and vote ratios
-✅ Visualizes anomalies interactively
-✅ Configurable thresholds for anomaly detection
-✅ Modular code structure for easy extension
-
----
-
-## 🔍 Example Insights
-
-- Polling stations with **turnout > 95%** and **vote share skewed toward one candidate** may be flagged.
-- Regions with **low invalid vote ratios** but **abnormally high turnout** could indicate irregular reporting.
+| st_name        | year | ac_name    | voter_turnout | vote_share | PDI  | fraud_score | fraud_flag |
+| -------------- | ---- | ---------- | ------------- | ---------- | ---- | ----------- | ---------- |
+| Andhra Pradesh | 1978 | Tekkali    | 97.6          | 91.2       | 0.98 | 0.97        | 1          |
+| Andhra Pradesh | 1978 | Srikakulam | 105.4         | 93.3       | 0.99 | 1.00        | 1          |
+| Andhra Pradesh | 1978 | Ichapuram  | 65.3          | 42.5       | 0.61 | 0.27        | 0          |
 
 ---
 
 ## 🧩 Future Enhancements
 
-- Integrate real election data APIs
-- Add geo-mapping visualization (Folium / Plotly Maps)
-- Include supervised classification with synthetic labeled data
-- Deploy as a public Streamlit web app
+- 📊 Interactive fraud visualization dashboard (Plotly.js)
+- 🗺️ Geo mapping (fraud hotspots)
+- 🤖 Auto model selection
+- 📈 Year-wise anomaly trend detection
 
 ---
 
-## 🤝 Contributing
+## 👨‍💻 Author
 
-Pull requests are welcome!
-Please fork this repository and submit a PR with clear commit messages.
-
----
-
-## 📜 License
-
-This project is open-source under the **MIT License**.
+**Diwosh Bhandara**  
+B.E. Computer Science and Engineering | Rajalakshmi Engineering College  
+🔗 [GitHub](https://github.com) | [LinkedIn](https://www.linkedin.com)
 
 ---
 
-## 👤 Author
-
-**Priyans Raj Bhandara**
-📧 [[priyans.46bhandara@gmail.com](mailto:priyans.46bhandara@gmail.com)]
+📜 Licensed under MIT License

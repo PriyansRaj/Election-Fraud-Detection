@@ -67,7 +67,7 @@ def predict(df_path: str) -> pd.DataFrame:
 
         os.makedirs("artifacts/predictions", exist_ok=True)
         save_path = os.path.join("artifacts", "predictions", "fraud_predictions.csv")
-        save_df(result_df, save_path)
+        save_df(df=result_df, save_path=save_path)
         logger.info(f"✅ Predictions saved to {save_path}")
 
         return result_df

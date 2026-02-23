@@ -29,7 +29,7 @@ class DataPreprocessing:
         self.df = read_csv(self.csv_path)
 
     @staticmethod
-    def cat_transformer(self):
+    def cat_transformer():
         cat_trans = Pipeline(steps=[
             ('imputer',SimpleImputer(strategy='most_frequent')),
             ("encoder",OneHotEncoder(handle_unknown='ignore'))
@@ -37,7 +37,7 @@ class DataPreprocessing:
         return cat_trans
 
     @staticmethod
-    def num_transformer(self):
+    def num_transformer():
         num_trans = Pipeline(steps=[
             ('imputer',KNNImputer(n_neighbors=5)),
             ("encoder",StandardScaler())
@@ -59,8 +59,8 @@ class DataPreprocessing:
       
         preprocessor = ColumnTransformer(
             transformers=[
-                ('cat', self.cat_transformer(self), low_card_cat),
-                ('num', self.num_transformer(self), numeric_cols)
+                ('cat', self.cat_transformer(), low_card_cat),
+                ('num', self.num_transformer(), numeric_cols)
             ]
         )
         
@@ -83,7 +83,7 @@ class DataPreprocessing:
             return read_csv(self.save_path)
         except Exception as e:
             logger.error(f"Error in preprocessing: {e}")
-            raise CustomError(e)
+            raise CustomError(e, sys)
     
 
     

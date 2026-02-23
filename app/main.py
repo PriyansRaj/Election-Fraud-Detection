@@ -1,12 +1,11 @@
 from fastapi import FastAPI, File, UploadFile, Request
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 import pandas as pd
 import io
 from src.anomaly_detection import predict
 from src.logging import logger
-from src.data_preprocessing import DataPreprocessing
 app = FastAPI(title="Election Fraud Detection")
 import os
 from src.utils import save_df
@@ -32,8 +31,10 @@ async def predict_file(request: Request, file: UploadFile = File(...)):
 
         logger.info(f"Uploaded file: {file.filename}, Shape: {df.shape}")
         # Run prediction
-        save_path = os.path.join("data/processed", ".csv")
-        save_df(save_path=save_path,df=df)
+        os.makedirs("data/processed", exist_ok=True)
+        uploaded_filename = os.path.basename(file.filename or "uploaded_data.csv")
+        save_path = os.path.join("data/processed", uploaded_filename)
+        save_df(save_path=save_path, df=df)
         results = predict(save_path)
 
         # Save results

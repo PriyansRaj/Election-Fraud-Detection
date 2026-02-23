@@ -1,77 +1,152 @@
 import os
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-from sklearn.model_selection import train_test_split
-from sklearn.decomposition import PCA
-from src.utils import save_df,save_obj,get_models
-from src.evaluation import select_best_model
-from src.evaluation import evaluate_clustering, evaluate_anomaly  
-from src.logging import logger
-from src.error import CustomError
 import sys
+from typing import Dict, Tuple
+
+import numpy as np
+import pandas as pd
+from sklearn.ensemble import IsolationForest
+from sklearn.neighbors import LocalOutlierFactor
+from sklearn.svm import OneClassSVM
+
+from src.error import CustomError
+from src.logging import logger
+from src.utils import save_df, save_obj
+
 
 class ModelTrainer:
+    """Train and persist the best anomaly detection model.
+
+    Selection is based on a robust unsupervised validation metric measured on a
+    holdout split. This avoids selecting a model only by score spread and keeps
+    inference feature-space aligned with training data.
+    """
+
     def __init__(self):
         self.csv_path = os.path.join("data", "processed", "preprocessed.csv")
         if not os.path.exists(self.csv_path):
-            raise CustomError(f"File not found: {self.csv_path}",sys)
+            raise CustomError(f"File not found: {self.csv_path}", sys)
 
         self.df = pd.read_csv(self.csv_path)
         logger.info(f"Loaded data from {self.csv_path}, shape={self.df.shape}")
 
-        self.pca = PCA(n_components=10, random_state=42)
+    @staticmethod
+    def _build_candidates(random_state: int = 42) -> Dict[str, object]:
+        return {
+            "IsolationForest_2pct": IsolationForest(
+                n_estimators=400,
+                contamination=0.02,
+                random_state=random_state,
+                n_jobs=-1,
+            ),
+            "IsolationForest_5pct": IsolationForest(
+                n_estimators=400,
+                contamination=0.05,
+                random_state=random_state,
+                n_jobs=-1,
+            ),
+            "IsolationForest_8pct": IsolationForest(
+                n_estimators=500,
+                contamination=0.08,
+                random_state=random_state,
+                n_jobs=-1,
+            ),
+            "LOF_20_5pct": LocalOutlierFactor(
+                n_neighbors=20,
+                contamination=0.05,
+                novelty=True,
+            ),
+            "LOF_35_5pct": LocalOutlierFactor(
+                n_neighbors=35,
+                contamination=0.05,
+                novelty=True,
+            ),
+            "OneClassSVM_rbf_5pct": OneClassSVM(
+                kernel="rbf",
+                nu=0.05,
+                gamma="scale",
+            ),
+        }
 
-    def split_data(self):
-       
-        X_train, X_test = train_test_split(self.df, test_size=0.3, random_state=42)
-        return X_train, X_test
+    @staticmethod
+    def _get_anomaly_scores(model: object, x: pd.DataFrame) -> np.ndarray:
+        if hasattr(model, "decision_function"):
+            return -model.decision_function(x)
+        if hasattr(model, "score_samples"):
+            return -model.score_samples(x)
+        return np.zeros(len(x))
 
-    def reduce_dimension(self):
-        X_train, X_test = self.split_data()
-        X_train_pca = self.pca.fit_transform(X_train)
-        X_test_pca = self.pca.transform(X_test)
-        logger.info("PCA transformation applied successfully.")
-        return X_train_pca, X_test_pca
+    @staticmethod
+    def _validation_metric(scores: np.ndarray) -> float:
+        """Higher is better.
 
-    def evaluate(self):
-        models = get_models()
-        X_train_pca, _ = self.reduce_dimension()
+        Metric rewards strong tail separation while penalizing unstable
+        distributions.
+        """
+        if scores.size == 0:
+            return float("-inf")
 
-        for name, model in models.items():
-            print(f"\n🔹 Evaluating {name}...")
-            if "Cluster" in name or name in ["KMeans", "DBSCAN", "OPTICS", "Birch", "MeanShift"]:
-                evaluate_clustering(model, X_train_pca)
-            else:
-                evaluate_anomaly(model, X_train_pca)
-        logger.info("All models evaluated successfully.")
+        q50 = np.percentile(scores, 50)
+        q90 = np.percentile(scores, 90)
+        q99 = np.percentile(scores, 99)
+        std = np.std(scores) + 1e-8
 
-    def get_best_model(self):
-        X_train_pca, X_test_pca = self.reduce_dimension()
-        best_model_train, results_df_train = select_best_model(X_train_pca)
-        best_model_test, results_df_test = select_best_model(X_test_pca)
+        tail_separation = (q99 - q90) / std
+        global_spread = (q90 - q50) / std
 
-        os.makedirs("artifacts/results", exist_ok=True)
-        save_df(results_df_train, "artifacts/results/result_train.csv")
-        save_df(results_df_test, "artifacts/results/result_test.csv")
+        return float(0.7 * tail_separation + 0.3 * global_spread)
 
-        print(f"\nBest model on TRAIN data: {best_model_train}")
-        print(f"Best model on TEST data: {best_model_test}")
-        os.makedirs("artifacts/models",exist_ok=True)
-        save_obj(best_model_train,'artifacts/model.best_train_model.pkl')
-        save_obj(best_model_train,'artifacts/model.best_test_model.pkl')
-        logger.info("Best model selected and results saved.")
-    
+    def _split_data(self, test_size: float = 0.3, random_state: int = 42) -> Tuple[pd.DataFrame, pd.DataFrame]:
+        train = self.df.sample(frac=1 - test_size, random_state=random_state)
+        test = self.df.drop(train.index)
+        return train.reset_index(drop=True), test.reset_index(drop=True)
 
-        return best_model_train, best_model_test
+    def select_best_model(self) -> Tuple[str, object, pd.DataFrame]:
+        x_train, x_test = self._split_data()
+        candidates = self._build_candidates()
+
+        results = []
+        best_name = ""
+        best_model = None
+        best_metric = float("-inf")
+
+        for name, model in candidates.items():
+            try:
+                model.fit(x_train)
+                test_scores = self._get_anomaly_scores(model, x_test)
+                metric = self._validation_metric(test_scores)
+
+                results.append({"model": name, "metric": metric})
+                logger.info(f"{name} validation metric: {metric:.4f}")
+
+                if metric > best_metric:
+                    best_metric = metric
+                    best_name = name
+                    best_model = model
+            except Exception as e:
+                logger.warning(f"Model '{name}' failed during training/evaluation: {e}")
+
+        if best_model is None:
+            raise CustomError("No model trained successfully.", sys)
+
+        results_df = pd.DataFrame(results).sort_values("metric", ascending=False)
+        return best_name, best_model, results_df
 
     def run(self):
-       
         logger.info("Starting Model Trainer pipeline...")
-        self.evaluate()
-        best_train, best_test = self.get_best_model()
-        logger.info(f"Pipeline complete. Best models → Train: {best_train}, Test: {best_test}")
-        print("\nModel training and evaluation complete!")
+
+        best_name, best_model, results_df = self.select_best_model()
+
+        os.makedirs("artifacts/results", exist_ok=True)
+        save_df(df=results_df, save_path="artifacts/results/model_selection.csv")
+
+        os.makedirs("artifacts/models", exist_ok=True)
+        model_path = "artifacts/models/model.best_train_model.pkl"
+        save_obj(obj=best_model, save_path=model_path)
+
+        logger.info(f"Best model selected: {best_name}")
+        logger.info(f"Best model saved to {model_path}")
+
+        return best_name
 
 
 if __name__ == "__main__":
